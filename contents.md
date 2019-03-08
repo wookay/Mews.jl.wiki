@@ -3,3 +3,4 @@
   - jive.jl
   - h3.jl
   - poptart.jl
+- nextjournal
