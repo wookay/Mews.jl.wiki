@@ -4,3 +4,5 @@
   - h3.jl
   - poptart.jl
 - nextjournal
+- jupyter
+- juno
